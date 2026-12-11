@@ -310,7 +310,7 @@
       <div class="lead-head reveal">
         <span class="eyebrow">Instructional Design · Portfolio</span>
         <h1>Deployed tools, built to <em>real</em> deployment <em>constraints</em>.</h1>
-        <p class="lead-sub">Each artifact below was shipped to students or teachers in the last two academic years, with the design decisions and, where available, the outcome data behind it. Figures carry confidence tags: verified, recorded, or approximate. One piece is marked as a concept: built for a workplace-safety audience and not yet piloted.</p>
+        <p class="lead-sub">Each artifact below was shipped to students or teachers in the last two academic years, with the design decisions and, where available, the outcome data behind it. Figures carry confidence tags: verified, recorded, or approximate. Two pieces are marked as concepts: built for workplace audiences (safety and contact-center training) and not yet piloted.</p>
       </div>
 
       <!-- OUTCOMES TILE: portfolio-wide context, not a card -->
@@ -353,6 +353,18 @@
             <span class="ctag">Synthesia</span>
             <span class="ctag">microlearning</span>
             <span class="ctag">job aid</span>
+          </div>
+          <span class="open">Open case <span class="arr">&rarr;</span></span>
+        </a>
+
+        <a class="card" href="#panel-highbill" data-modal="panel-highbill">
+          <span class="k">Branching scenario video · Concept</span>
+          <h3>The High-Bill Call: Acknowledge, Explain, Offer Options</h3>
+          <p>An interactive training video for contact-center agents: two branching decisions with feedback on every choice, built on a realistic high-bill call. A concept piece, not yet piloted.</p>
+          <div class="tags-row">
+            <span class="ctag">Synthesia</span>
+            <span class="ctag">branching scenario</span>
+            <span class="ctag">contact center</span>
           </div>
           <span class="open">Open case <span class="arr">&rarr;</span></span>
         </a>
@@ -1136,6 +1148,86 @@
       </div>
       <div class="comp-tags">
         <strong>Competencies:</strong> microlearning · Synthesia video · quick reference guides · performance support · AI roleplay practice · evidence-based design · accessibility review
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PANEL: HIGH-BILL CALL (CONCEPT PIECE) ================= -->
+  <section class="panel" id="panel-highbill" role="dialog" aria-modal="true" aria-labelledby="highbill-title" tabindex="-1">
+    <div class="panel-inner">
+      <button class="panel-close" type="button" aria-label="Close">&times;</button>
+      <span class="k">Contact-center training · Concept piece, not piloted</span>
+      <h2 id="highbill-title">The high-bill call: acknowledge, explain, offer options</h2>
+      <p class="sub">A customer calls back because her bill doubled and the last call ended without an answer. This interactive video puts a new agent in that call and asks them to choose what to say at two key moments, with feedback on every choice. It is a concept piece for a retail energy contact-center audience, not affiliated with any employer and not yet piloted with learners.</p>
+
+      <dl class="glance" aria-label="At a glance">
+        <div><dt>Role</dt><dd>Design, scripting, and research; build was AI-assisted</dd></div>
+        <div><dt>Audience</dt><dd>New retail energy contact-center agents (concept audience)</dd></div>
+        <div><dt>Tools</dt><dd>Synthesia interactive video (branching and buttons)</dd></div>
+        <div><dt>Core constraint</dt><dd>Practice the decision, not just watch it</dd></div>
+        <div><dt>Outcome</dt><dd>Built and shared; not yet piloted with learners</dd></div>
+      </dl>
+
+      <div class="video-frame hero-shot">
+        <iframe src="https://share.synthesia.io/embeds/videos/079eb3cb-eb37-4825-8941-f839dcbf2612" title="The High-Bill Call: Acknowledge, Explain, Offer Options, interactive training video with two branching questions" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+      </div>
+      <p class="note" style="max-width:640px;margin:0.6rem auto 0">Interactive video built in Synthesia: 16 scenes, two branching questions, and three end buttons. Choose an answer in the player to follow a branch. Run time depends on the path taken. <a href="https://share.synthesia.io/079eb3cb-eb37-4825-8941-f839dcbf2612" target="_blank" rel="noopener">Open the video in a new tab</a>.</p>
+
+      <h3 class="section-h">What I Built</h3>
+      <div class="prose">
+        <p>One complete call, from the incoming-call screen to wrap-up, set in a training-mode agent desktop with sample data only. The caller, Marisol, is a six-year customer on her second call about the same bill.</p>
+        <ul class="clean">
+          <li><strong>Model it:</strong> a trainer walks through caller verification and five checks that explain most high bills: usage, weather, rate, billing days, and delivery charges or meter reads.</li>
+          <li><strong>Decide it:</strong> two branching questions. Each answer plays Marisol's reaction first, then short coaching. Weaker answers loop back so the learner can try again.</li>
+          <li><strong>Offer options:</strong> the close covers assistance programs, deferred payment arrangements, and paying the undisputed portion of a bill.</li>
+        </ul>
+      </div>
+
+      <figure class="shot shot-solo">
+        <img src="images/highbill-video-open.jpg" alt="Opening scene: a training-mode agent desktop called CareDesk shows an incoming call from Marisol R., residential customer since 2020, IVR reason Billing question: bill doubled, second call this month, with a heads-up that the previous call ended without a resolution. A photo of Marisol appears in a circle on the right.">
+        <figcaption>The opening scene. The learner sees what an agent would see before answering: a repeat caller, and a previous call with no resolution.</figcaption>
+      </figure>
+
+      <h3 class="section-h">Design Decisions</h3>
+      <div class="needs">
+        <div class="need">
+          <div class="n-need">Wrong answers are plausible, not obvious.</div>
+          <div class="n-resp"><span class="lbl">Why</span>A choice the learner would never make teaches nothing. Each distractor is a move a new agent might reasonably try on a real call.</div>
+        </div>
+        <div class="need">
+          <div class="n-need">The customer reacts before the coach speaks.</div>
+          <div class="n-resp"><span class="lbl">Why</span>Hearing Marisol's response first lets the learner see the effect of a choice in the call itself, the way they will on the floor, before it is explained.</div>
+        </div>
+        <div class="need">
+          <div class="n-need">Policy wording was checked against the Texas rule.</div>
+          <div class="n-resp"><span class="lbl">Source</span>Assistance programs and deferred payment language follow the Public Utility Commission of Texas customer-protection rule, 16 TAC §25.480.</div>
+        </div>
+        <div class="need">
+          <div class="n-need">A contact-center supervisor review and a fresh-eyes review shaped the final version.</div>
+          <div class="n-resp"><span class="lbl">Why</span>The supervisor review added caller verification, the five bill checks, and the options close. A separate AI-assisted review, written from the view of someone new to the topic, flagged confusing moments, which were fixed before the final render.</div>
+        </div>
+      </div>
+
+      <h3 class="section-h">Accessibility</h3>
+      <div class="prose">
+        <p>Images on this page carry text alternatives. Captions in the shared player and keyboard access to the branching buttons have not yet been checked; both are listed here as open items, not as claims.</p>
+      </div>
+
+      <h3 class="section-h">Limits</h3>
+      <div class="prose">
+        <ul class="clean">
+          <li>This is a concept piece. It has not been piloted with learners, and no outcome is claimed.</li>
+          <li>The utility, agent desktop, and customer are fictional, and every screen uses sample data.</li>
+          <li>The end buttons point back to this portfolio; in a live rollout they would open a job aid, a practice session, and a survey.</li>
+        </ul>
+        <p><strong>Disclosure:</strong> I directed the design, scripting, and research; the storyboard build and Synthesia assembly were AI-assisted.</p>
+      </div>
+
+      <div class="comp-tags">
+        <strong>Sources:</strong> Public Utility Commission of Texas, 16 TAC §25.480 (Bill Payment and Adjustments)
+      </div>
+      <div class="comp-tags">
+        <strong>Competencies:</strong> branching scenario design · Synthesia interactive video · contact-center training · feedback design · evidence-based design · accessibility review
       </div>
     </div>
   </section>
